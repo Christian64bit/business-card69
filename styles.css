@@ -1,0 +1,20 @@
+body {
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.card {  
+    background-color: #d9cab3;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    border-bottom: 5px solid #8c7a6b ;
+    border-left: 5px solid #8c7a6b ;
+}
+
+.avatar {
+    width: 150px;
+}
